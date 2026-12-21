@@ -1,0 +1,4 @@
+Optional ModernCoreOverlayV1 interface adapted for UltraWH.
+ModernCore, Copyright (c) 2026 Softik Inquisitor (https://t.me/softik_inquisitor).
+https://github.com/xKumorio/ModernCore
+CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/
